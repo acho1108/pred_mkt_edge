@@ -1,0 +1,18 @@
+# runtime state — local trading DBs, not source
+pmq.db
+research.db
+*.db
+
+# emergency stop marker
+KILL
+
+# logs
+logs/
+
+# credentials — live trading reads these from the environment, never from disk
+.env
+*.pem
+*.key
+
+__pycache__/
+*.py[cod]
