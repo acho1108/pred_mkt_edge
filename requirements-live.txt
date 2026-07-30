@@ -1,0 +1,6 @@
+# Live mode only. Installing these does NOT arm live trading — that still
+# requires mode=live in config.json plus the acknowledgement env var.
+-r requirements.txt
+
+cryptography>=42      # Kalshi RSA request signing (engine/live.py)
+py-clob-client        # Polymarket CLOB order placement

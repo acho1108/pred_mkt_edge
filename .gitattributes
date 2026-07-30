@@ -1,0 +1,7 @@
+# systemd treats a trailing CR as part of the ExecStart path and fails with a
+# confusing "No such file or directory" — keep unit files LF regardless of the
+# platform they were edited on.
+*.service text eol=lf
+
+# The Windows launcher must keep CRLF.
+*.bat text eol=crlf

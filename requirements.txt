@@ -1,0 +1,4 @@
+# Paper mode needs only this. Everything else the loop uses is stdlib
+# (sqlite3, http.server, zoneinfo) — but zoneinfo needs system tzdata present,
+# which slim container images omit. See deploy/README.md.
+requests>=2.31

@@ -1,0 +1,47 @@
+[Unit]
+Description=pmq automated prediction-market trading loop
+Documentation=https://github.com/acho1108/pred_mkt_edge
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pmq
+Group=pmq
+WorkingDirectory=/opt/pmq
+ExecStart=/opt/pmq/.venv/bin/python -m pmq run
+# The loop catches per-cycle exceptions itself, so a process exit means
+# something structural broke. Back off 30s rather than hot-looping.
+Restart=always
+RestartSec=30
+# Kill the whole group; the dashboard and research collector are threads,
+# but SIGTERM to a bare python leaves them if the main thread is in sleep().
+KillMode=control-group
+TimeoutStopSec=30
+
+# stdout/stderr -> journalctl. The loop also writes to the runlog table.
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=pmq
+
+# Hardening. ProtectSystem=strict makes the filesystem read-only except
+# ReadWritePaths — pmq needs /opt/pmq writable for pmq.db, research.db,
+# pairs.json, and the KILL file. This is why the install lives in /opt and
+# not a home directory (ProtectHome=true would block that).
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/pmq
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+RestrictNamespaces=true
+LockPersonality=true
+# The dashboard binds 127.0.0.1 and the singleton guard binds a local port;
+# no inbound sockets need to be reachable off-box.
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

@@ -28,6 +28,13 @@ every logon (`schtasks /create /sc onlogon` needs admin on this machine and
 was denied). **Delete that shortcut to disable autostart.** A singleton
 guard (localhost port 47831) makes accidental double-starts exit cleanly.
 
+Dependencies: `pip install -r requirements.txt` (paper mode needs only
+`requests`). To run it 24/7 on a Linux box instead of a desktop, see
+[deploy/README.md](deploy/README.md) — systemd unit, SSH tunnel for the
+dashboard, and how to carry the paper track record across. Note the singleton
+guard is per-machine: two hosts running the loop will diverge into two
+unrelated track records.
+
 ## Strategies
 
 | Strategy | Edge | Risk |
