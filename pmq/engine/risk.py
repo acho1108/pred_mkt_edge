@@ -12,6 +12,8 @@ from ..config import KILL_FILE
 from ..models import Signal
 from . import store
 
+MIN_ORDER_USD = 5.0  # not worth the round-trip below this
+
 
 class RiskManager:
     def __init__(self, cfg: dict, conn):
@@ -50,21 +52,39 @@ class RiskManager:
         row = self.conn.execute("SELECT COALESCE(SUM(cost_usd),0) c FROM positions").fetchone()
         return row["c"]
 
-    def size_order(self, sig: Signal) -> tuple[float, str]:
-        """Clamp a signal's notional to risk limits. Returns (usd, reason_if_zero)."""
+    def size_order(self, sig: Signal, min_notional: float | None = None) -> tuple[float, str]:
+        """Clamp a signal's notional to risk limits. Returns (usd, reason_if_zero).
+
+        `min_notional` overrides the standalone-order floor. Arb baskets pass
+        0: a hedged leg can legitimately be worth cents — a 0.2c longshot
+        against a 92c other side — and rejecting the small leg silently killed
+        the entire basket. The caller checks the basket total instead.
+
+        The reason string names the *binding* constraint. It is the only
+        explanation of why a signal never became a fill, so it must be
+        specific enough to act on.
+        """
+        floor = MIN_ORDER_USD if min_notional is None else min_notional
         eq = self._equity()
         if eq <= 0:
             return 0.0, "no equity"
         cash = store.get_state(self.conn, "cash", 0.0) or 0.0
 
-        cap = min(
-            sig.size_usd,
-            self.cfg["max_order_usd"],
-            eq * self.cfg["max_position_pct"],
-            eq * self.cfg["max_strategy_exposure_pct"] - self.strategy_exposure(sig.strategy),
-            eq * self.cfg["max_total_exposure_pct"] - self.total_exposure(),
-            cash,
-        )
-        if cap < 5.0:  # not worth the round-trip below $5
-            return 0.0, "below minimum viable order after caps"
+        bounds = {
+            "signal size": sig.size_usd,
+            "max_order_usd": self.cfg["max_order_usd"],
+            "max_position_pct": eq * self.cfg["max_position_pct"],
+            "max_strategy_exposure_pct": (
+                eq * self.cfg["max_strategy_exposure_pct"] - self.strategy_exposure(sig.strategy)
+            ),
+            "max_total_exposure_pct": (
+                eq * self.cfg["max_total_exposure_pct"] - self.total_exposure()
+            ),
+            "available cash": cash,
+        }
+        name, cap = min(bounds.items(), key=lambda kv: kv[1])
+        if cap <= 0:
+            return 0.0, f"{name} exhausted (${cap:.2f})"
+        if cap < floor:
+            return 0.0, f"${cap:.2f} below ${floor:.2f} minimum order (bound by {name})"
         return cap, ""

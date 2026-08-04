@@ -19,9 +19,16 @@ from difflib import SequenceMatcher
 
 from ..config import ROOT
 from ..data import kalshi as ks
+from ..engine import store
 from ..models import Signal
 
 PAIRS_PATH = ROOT / "pairs.json"
+
+# Auto-confirm never fires further apart than this, regardless of how well the
+# question text matches. Overridable via strategies.xplat_arb in config.json.
+DEFAULT_MAX_AUTO_CONFIRM_CLOSE_DAYS = 3
+
+_warned_auto_suppressed = False
 
 _STOP = {"will", "the", "a", "an", "in", "on", "at", "by", "of", "to", "be", "before", "2025", "2026"}
 
@@ -76,6 +83,7 @@ def discover_pairs(cfg: dict, pm_events: list[dict], kalshi_markets: list[dict])
     """Match Polymarket binary markets to Kalshi markets; merge into pairs.json."""
     p = cfg["strategies"]["xplat_arb"]
     min_sim = p["min_match_similarity"]
+    max_close_days = p.get("max_auto_confirm_close_days", DEFAULT_MAX_AUTO_CONFIRM_CLOSE_DAYS)
     auto_ok = cfg["mode"] == "paper" and p.get("auto_confirm_pairs_in_paper", False)
 
     # Below min_sim down to this floor: recorded unconfirmed for human review,
@@ -122,13 +130,18 @@ def discover_pairs(cfg: dict, pm_events: list[dict], kalshi_markets: list[dict])
                 best = (sim, km, close_days)
         if best and (m["conditionId"], best[1]["ticker"]) not in known:
             sim, km, close_days = best
-            # Paper self-confirms only near-identical question text, or high
-            # similarity with tight close proximity. Live never self-confirms
-            # (auto_ok is false there): a human must read both venues'
-            # resolution rules first.
-            confirm = auto_ok and (
-                sim >= 0.98
-                or (sim >= min_sim and close_days is not None and close_days <= 3)
+            # Auto-confirm demands high similarity AND tight close proximity.
+            # Identical question text is not sufficient on its own: Kalshi
+            # encodes the expiry in the ticker, not the title, so "Will X be
+            # the next Prime Minister of Israel?" scores 1.000 against a
+            # Polymarket question while resolving 18 years later
+            # (KXNEXTISRAELPM-45JAN01). Text similarity cannot see that; the
+            # close-date gap can. An unknown close date never auto-confirms.
+            confirm = bool(
+                auto_ok
+                and sim >= min_sim
+                and close_days is not None
+                and close_days <= max_close_days
             )
             pairs.append(
                 {
@@ -140,6 +153,9 @@ def discover_pairs(cfg: dict, pm_events: list[dict], kalshi_markets: list[dict])
                     "close_days_apart": close_days,
                     "confirmed": bool(confirm),
                     "auto_confirmed": bool(confirm),
+                    # Provenance. Live trades only pairs whose confirmation
+                    # came from a human, so this must record who vouched.
+                    "confirmed_by": "auto" if confirm else None,
                     "discovered": datetime.now(timezone.utc).isoformat(),
                 }
             )
@@ -148,12 +164,73 @@ def discover_pairs(cfg: dict, pm_events: list[dict], kalshi_markets: list[dict])
     return pairs
 
 
-def scan(cfg: dict, pm_events: list[dict], books_cache: dict) -> list[Signal]:
+def tradeable(pair: dict, live: bool) -> bool:
+    """Whether a recorded pair may be traded in this mode.
+
+    pairs.json outlives any single run and is shared across modes, so a paper
+    session's self-confirmations are still sitting there marked
+    `confirmed: true` when someone flips mode to live. Refusing
+    machine-confirmed pairs here — not just declining to create new ones — is
+    what actually enforces "a human read both resolution rules before real
+    money touched this".
+    """
+    if not pair.get("confirmed"):
+        return False
+    if live and (pair.get("auto_confirmed") or pair.get("confirmed_by") == "auto"):
+        return False
+    return True
+
+
+def reaudit_pairs(cfg: dict) -> dict:
+    """Re-apply the current auto-confirm rule to already-recorded pairs.
+
+    Confirmations are sticky: entries blessed under an older, looser rule keep
+    trading until something revokes them. Only machine confirmations are
+    touched — a human's `confirmed_by` is never overridden.
+    """
+    p = cfg["strategies"]["xplat_arb"]
+    min_sim = p["min_match_similarity"]
+    max_close_days = p.get("max_auto_confirm_close_days", DEFAULT_MAX_AUTO_CONFIRM_CLOSE_DAYS)
+
+    pairs = load_pairs()
+    revoked = []
+    for pair in pairs:
+        if not pair.get("confirmed"):
+            continue
+        if not (pair.get("auto_confirmed") or pair.get("confirmed_by") == "auto"):
+            continue  # human-confirmed; leave alone
+        sim = pair.get("similarity") or 0.0
+        close_days = pair.get("close_days_apart")
+        if sim >= min_sim and close_days is not None and close_days <= max_close_days:
+            pair.setdefault("confirmed_by", "auto")
+            continue
+        if close_days is None:
+            why = "close date unknown"
+        elif close_days > max_close_days:
+            why = f"close dates {close_days}d apart (max {max_close_days}d)"
+        else:
+            why = f"similarity {sim} below {min_sim}"
+        pair["confirmed"] = False
+        pair["auto_confirmed"] = False
+        pair["confirmed_by"] = None
+        pair["revoked_reason"] = why
+        revoked.append(pair)
+    save_pairs(pairs)
+    return {
+        "total": len(pairs),
+        "revoked": revoked,
+        "still_confirmed": sum(1 for x in pairs if x.get("confirmed")),
+    }
+
+
+def scan(cfg: dict, pm_events: list[dict], books_cache: dict, conn=None) -> list[Signal]:
     from ..data import polymarket as pm
 
     p = cfg["strategies"]["xplat_arb"]
     min_edge = p["min_edge"]
+    live = cfg["mode"] == "live"
     signals: list[Signal] = []
+    suppressed = 0
 
     pm_by_cond = {}
     for ev in pm_events:
@@ -161,7 +238,9 @@ def scan(cfg: dict, pm_events: list[dict], books_cache: dict) -> list[Signal]:
             pm_by_cond[m.get("conditionId")] = m
 
     for pair in load_pairs():
-        if not pair.get("confirmed"):
+        if not tradeable(pair, live):
+            if live and pair.get("confirmed"):
+                suppressed += 1
             continue
         m = pm_by_cond.get(pair["pm_condition_id"])
         if m is None or not pm.is_tradeable(m):
@@ -214,4 +293,17 @@ def scan(cfg: dict, pm_events: list[dict], books_cache: dict) -> list[Signal]:
                     note=f"{name} sums {total:.3f} incl. Kalshi fee",
                 )
             )
+
+    global _warned_auto_suppressed
+    if suppressed and not _warned_auto_suppressed:
+        _warned_auto_suppressed = True
+        msg = (
+            f"xplat_arb: {suppressed} machine-confirmed pairs are NOT tradeable in live mode. "
+            "Review each against both venues' resolution rules, then set "
+            '"confirmed": true and "confirmed_by": "<your name>" to enable it.'
+        )
+        if conn is not None:
+            store.log(conn, msg, level="WARN")
+        else:
+            print(msg, flush=True)
     return signals

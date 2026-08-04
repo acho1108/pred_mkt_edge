@@ -5,6 +5,7 @@
   python -m pmq run        continuous trading loop (serves dashboard too)
   python -m pmq status     portfolio, P&L, recent activity
   python -m pmq dashboard  dashboard only (view without trading)
+  python -m pmq audit-pairs  re-apply the auto-confirm rule to pairs.json
 """
 import sys
 
@@ -61,6 +62,23 @@ def cmd_status() -> None:
         print(f"  {r['ts']} {r['level']} {r['msg'][:140]}")
 
 
+def cmd_audit_pairs() -> None:
+    from .strategies import xplat_arb
+
+    cfg = config.load()
+    res = xplat_arb.reaudit_pairs(cfg)
+    revoked = res["revoked"]
+    print(f"pairs re-audited:  {res['total']}")
+    print(f"  revoked:         {len(revoked)}")
+    print(f"  still confirmed: {res['still_confirmed']}")
+    if revoked:
+        print("\nrevoked (no longer tradeable until a human confirms them):")
+        for p in revoked[:25]:
+            print(f"  - {p['revoked_reason']:38s} {p['pm_question'][:58]}")
+        if len(revoked) > 25:
+            print(f"  ... and {len(revoked) - 25} more")
+
+
 def main() -> None:
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
     if cmd == "scan":
@@ -75,6 +93,8 @@ def main() -> None:
         main_loop(once=False)
     elif cmd == "status":
         cmd_status()
+    elif cmd == "audit-pairs":
+        cmd_audit_pairs()
     elif cmd == "dashboard":
         from . import dashboard
 

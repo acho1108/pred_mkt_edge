@@ -33,7 +33,8 @@
       "enabled": true,
       "min_edge": 0.025,
       "min_match_similarity": 0.90,
-      "auto_confirm_pairs_in_paper": true
+      "auto_confirm_pairs_in_paper": true,
+      "max_auto_confirm_close_days": 3
     },
     "favorite_decay": {
       "enabled": false,

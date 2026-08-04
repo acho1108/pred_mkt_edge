@@ -2,6 +2,7 @@
 import socket
 import time
 import traceback
+from collections import defaultdict
 
 SINGLETON_PORT = 47831  # held while a loop runs; second instance exits cleanly
 
@@ -20,7 +21,7 @@ from .data import kalshi as ks
 from .data import polymarket as pm
 from .engine import settle, store
 from .engine.paper import PaperExecutor
-from .engine.risk import RiskManager
+from .engine.risk import MIN_ORDER_USD, RiskManager
 from .strategies import (
     favorite_decay,
     pm_binary_arb,
@@ -69,7 +70,7 @@ def run_cycle(cfg: dict, conn, discover: bool = False) -> dict:
     if scfg["pm_negrisk_arb"]["enabled"]:
         signals += pm_negrisk_arb.scan(cfg, events[: scfg["pm_negrisk_arb"]["scan_top_events"]], books)
     if scfg["xplat_arb"]["enabled"]:
-        signals += xplat_arb.scan(cfg, events, books)
+        signals += xplat_arb.scan(cfg, events, books, conn)
     open_ids = {r["market_id"] for r in conn.execute("SELECT market_id FROM positions")}
     if scfg.get("weather_lag", {}).get("enabled"):
         signals += weather_lag.scan(cfg, open_ids)
@@ -99,13 +100,33 @@ def run_cycle(cfg: dict, conn, discover: bool = False) -> dict:
     if halt:
         store.log(conn, f"trading halted: {halt}", level="WARN")
     elif signals:
-        # Size every leg; drop whole groups where any leg sized to zero.
-        sized, dead_groups = [], set()
+        # Size every leg; drop whole groups where any leg hit a hard cap.
+        # Basket legs waive the per-order minimum (min_notional=0) — the floor
+        # is meant to stop uneconomic standalone orders, but applied per leg it
+        # silently deleted whole arbs whose cheap side was worth under $5.
+        sized, dead_groups = [], {}
         for sig in signals:
-            usd, why = rm.size_order(sig)
-            if usd <= 0 and sig.group_id:
-                dead_groups.add(sig.group_id)
+            usd, why = rm.size_order(sig, min_notional=0.0 if sig.group_id else None)
+            if usd <= 0:
+                store.log(
+                    conn,
+                    f"signal blocked [{sig.strategy}] {sig.market_name[:80]}: {why}",
+                    level="WARN",
+                )
+                if sig.group_id:
+                    dead_groups.setdefault(sig.group_id, why)
             sized.append((sig, usd))
+
+        # The minimum applies to the basket as a whole.
+        basket_usd = defaultdict(float)
+        for s, u in sized:
+            if s.group_id:
+                basket_usd[s.group_id] += u
+        for gid, total in basket_usd.items():
+            if gid not in dead_groups and total < MIN_ORDER_USD:
+                dead_groups[gid] = f"basket total ${total:.2f} below ${MIN_ORDER_USD:.2f} minimum"
+                store.log(conn, f"basket {gid} dropped: {dead_groups[gid]}", level="WARN")
+
         sized = [(s, u) for s, u in sized if u > 0 and s.group_id not in dead_groups]
         if sized:
             if cfg["mode"] == "live":

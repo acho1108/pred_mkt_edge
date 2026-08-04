@@ -17,9 +17,11 @@
     "kalshi_title": "Will Luiz In\u00e1cio Lula da Silva win the 2026 Brazilian presidential election?",
     "similarity": 1.0,
     "close_days_apart": 387,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:20.013597+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:20.013597+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 387d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x63d8f3a34c90bd5342dda8acf62b6a898dfa52f86475efaf180b66493ef6af80",
@@ -28,9 +30,11 @@
     "kalshi_title": "Will Jair Bolsonaro win the 2026 Brazilian presidential election?",
     "similarity": 1.0,
     "close_days_apart": 387,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:20.041600+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:20.041600+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 387d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xdd3d104667774208eae2239f576122ecdd1c04ba81cc14d26d22a36b33887977",
@@ -39,9 +43,11 @@
     "kalshi_title": "Will Fernando Haddad win the 2026 Brazilian presidential election?",
     "similarity": 1.0,
     "close_days_apart": 387,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:20.068104+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:20.068104+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 387d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x37ec4c6b57a18b16eed1241f6155ee7ff45bc1697d7848f15ac33d406e38ed00",
@@ -50,9 +56,11 @@
     "kalshi_title": "Will Michelle Bolsonaro win the 2026 Brazilian presidential election?",
     "similarity": 1.0,
     "close_days_apart": 387,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:20.096111+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:20.096111+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 387d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xe1d5733322fd2215f136412f419d9ff805d097f78c68de3261515ff736895f2b",
@@ -61,9 +69,11 @@
     "kalshi_title": "Will Eduardo Bolsonaro win the 2026 Brazilian presidential election?",
     "similarity": 1.0,
     "close_days_apart": 387,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:20.123106+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:20.123106+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 387d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x05297f854d3b757d5e51a1a29c7f225a80b14b2a161d6b7f9a61677da7a80ced",
@@ -72,9 +82,11 @@
     "kalshi_title": "Will Renan Santos win the 2026 Brazilian presidential election?",
     "similarity": 1.0,
     "close_days_apart": 387,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:20.176871+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:20.176871+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 387d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x1a01bf78f56a507fcb666d564d8c8b91b0750679163ed6e96746102c9b7d285d",
@@ -83,9 +95,11 @@
     "kalshi_title": "Will Fl\u00e1vio Bolsonaro win the 2026 Brazilian presidential election?",
     "similarity": 1.0,
     "close_days_apart": 387,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:20.204011+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:20.204011+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 387d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xbca3d70ec52a5a441ccc365a3b1b48b9cd0f08dfff4bc5871e2cd92d0d92caa1",
@@ -94,9 +108,11 @@
     "kalshi_title": "Will Ronaldo Caiado win the 2026 Brazilian presidential election?",
     "similarity": 1.0,
     "close_days_apart": 387,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:20.232016+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:20.232016+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 387d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x054725b2a7971376f7924a7021221b12acc50fe78d97817824fe411704d5b5a2",
@@ -105,9 +121,11 @@
     "kalshi_title": "Will Romeu Zema win the 2026 Brazilian presidential election?",
     "similarity": 1.0,
     "close_days_apart": 387,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:20.259522+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:20.259522+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 387d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x70f1a7d2cd490b640676d5e31470bcbe16fef40087de1af8b6f6e44e299b5784",
@@ -127,9 +145,11 @@
     "kalshi_title": "Will Aldo Rebelo win the 2026 Brazilian presidential election?",
     "similarity": 1.0,
     "close_days_apart": 387,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:20.367035+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:20.367035+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 387d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xe6bcc2f1dd025ce5e1833190f7c60a71171c94f805df55b9ab0ded695ec93565",
@@ -149,9 +169,11 @@
     "kalshi_title": "Will Yair Lapid be the next Prime Minister of Israel?",
     "similarity": 1.0,
     "close_days_apart": 6577,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:35.185803+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:35.185803+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6577d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xf773a12cc13214fc493ec398f96c4ea5ec87ea4ff3b29795041d5498e314ad1e",
@@ -160,9 +182,11 @@
     "kalshi_title": "Will Benny Gantz be the next Prime Minister of Israel?",
     "similarity": 1.0,
     "close_days_apart": 6577,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:35.212803+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:35.212803+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6577d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xa653be0f150dbe055a532ea02977338bb31f49d1f723b2a48c1f67847a73cb7d",
@@ -171,9 +195,11 @@
     "kalshi_title": "Will Yossi Cohen be the next Prime Minister of Israel?",
     "similarity": 1.0,
     "close_days_apart": 6577,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:35.238807+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:35.238807+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6577d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x4bf44e9885ee8f43148458d5c9537d96c940cf48414557528358d65870131517",
@@ -182,9 +208,11 @@
     "kalshi_title": "Will Itamar Ben-Gvir be the next Prime Minister of Israel?",
     "similarity": 1.0,
     "close_days_apart": 6577,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:35.265858+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:35.265858+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6577d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x93d07ffcf5c243b98e655380eb876d4a3393351b7325059064cb5a4b1ff6ceb2",
@@ -193,9 +221,11 @@
     "kalshi_title": "Will Yariv Levin be the next Prime Minister of Israel?",
     "similarity": 1.0,
     "close_days_apart": 6577,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:35.292369+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:35.292369+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6577d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xb25a93dc8c0f28dc404f7ee41cf6788a9de054418bd068740849b4a2995486e9",
@@ -204,9 +234,11 @@
     "kalshi_title": "Will Israel Katz be the next Prime Minister of Israel?",
     "similarity": 1.0,
     "close_days_apart": 6577,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:35.344372+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:35.344372+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6577d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x9ed0ecc8b8589e67967d44c4420944a41b6a6806419019a1581d514174eee9b1",
@@ -215,9 +247,11 @@
     "kalshi_title": "Will Naftali Bennett be the next Prime Minister of Israel?",
     "similarity": 1.0,
     "close_days_apart": 6577,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:35.396879+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:35.396879+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6577d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xdbe93b5a701f36076a560fa4b9ba59e365a6e8e2ea6a83764640010657277ca4",
@@ -237,9 +271,11 @@
     "kalshi_title": "Will Avigdor Lieberman be the next Prime Minister of Israel?",
     "similarity": 1.0,
     "close_days_apart": 6577,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:35.449884+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:35.449884+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6577d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xfcd53c97fef81c4ecad8a97c8c47fdf1ce0a54a0daeff7bae53eaa3a9af343f2",
@@ -248,9 +284,11 @@
     "kalshi_title": "Will Yair Golan be the next Prime Minister of Israel?",
     "similarity": 1.0,
     "close_days_apart": 6577,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:35.477390+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:35.477390+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6577d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x8126317d621047fb13d508a2651eecc8d38305904671822a62309c5aabd353aa",
@@ -259,9 +297,11 @@
     "kalshi_title": "Will Marine Le Pen win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.013511+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.013511+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x290b3a5826b17e48ae7166b188767d95df5a9ed0b69fda116d98d0d27d753281",
@@ -270,9 +310,11 @@
     "kalshi_title": "Will \u00c9ric Zemmour win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.041606+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.041606+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xce610556ec78cfd7894f4169d91fe70e31c2fb49f927fffd7fe7d06530f88d56",
@@ -281,9 +323,11 @@
     "kalshi_title": "Will David Lisnard win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.071098+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.071098+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x0b4fdc620f5aeafbfa8603a7fe9f3dd2dbae70e73aa157c8c94275676043ce06",
@@ -292,9 +336,11 @@
     "kalshi_title": "Will Laurent Wauquiez win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.099550+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.099550+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x6189539ff1b08bc4052607d89921663ca0de0f0cd70b79c9993d7f9f3211ec3e",
@@ -303,9 +349,11 @@
     "kalshi_title": "Will Gabriel Attal win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.129161+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.129161+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xa203cc908da0d417590e01f89fb651a335650d6b797da76ac28726d5f8c7610b",
@@ -314,9 +362,11 @@
     "kalshi_title": "Will Fran\u00e7ois Hollande win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.157240+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.157240+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x174ea87d011bfd0b230efc45e0b4d0756d38af91f0ffbab70013a582603c2be8",
@@ -325,9 +375,11 @@
     "kalshi_title": "Will Jean-Luc M\u00e9lenchon win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.186672+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.186672+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x20fd4cf096367edbd429168764db975b582249a7a3818684d051f445a3efaed1",
@@ -336,9 +388,11 @@
     "kalshi_title": "Will Dominique de Villepin win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.244737+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.244737+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xaba4bb720c6c1b2e48087f5af4a57fd1e9f05814a936e9f6b1c37f10436a34fc",
@@ -358,9 +412,11 @@
     "kalshi_title": "Will Val\u00e9rie P\u00e9cresse win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.330440+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.330440+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x0b298ab2b2cad3308d486c804985c1ede7ea949bde363f44784a3b2a460be788",
@@ -369,9 +425,11 @@
     "kalshi_title": "Will \u00c9lisabeth Borne win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.359484+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.359484+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x8c1faa77d8ded9f94ffef7fe6326421a9890efd769ddcfd17808985c4a4ba93a",
@@ -380,9 +438,11 @@
     "kalshi_title": "Will Jean Castex win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.387903+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.387903+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xcd050c1af02067e33e03861ff6f67c1c85def8bf4bd196256e6d2b178509533b",
@@ -391,9 +451,11 @@
     "kalshi_title": "Will Carole Delga win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.417381+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.417381+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xa6c3848b7861841cc9d93a5c2c1d26b3f44e0298a49889968a627214a2b177ae",
@@ -402,9 +464,11 @@
     "kalshi_title": "Will Manuel Bompard win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.446051+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.446051+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x934225abdf22ea08692f5411dd43ea16d859e7b30b880dbe521d8fc2cc3f013f",
@@ -413,9 +477,11 @@
     "kalshi_title": "Will S\u00e9bastien Lecornu win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.503577+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.503577+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x1166388a24a3f2a9bb0a45956bdb205c70f0ecafb8539e277a57adf022e306be",
@@ -424,9 +490,11 @@
     "kalshi_title": "Will Jordan Bardella win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.533263+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.533263+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x46f2f457e14ee9021ebd0ef4c27eacd98fdceaf7f2938b484e2551e9e3275ae8",
@@ -435,9 +503,11 @@
     "kalshi_title": "Will \u00c9douard Philippe win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.573757+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.573757+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x06a27c2810eaca94b53e7a17f15ad47761399ba445a6b02039b2679da203262d",
@@ -446,9 +516,11 @@
     "kalshi_title": "Will Xavier Bertrand win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.608442+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.608442+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x4c799a8378d60f34f055cf5c61fc3f6f1a6e7abe5d5384ef37961c506eab867c",
@@ -457,9 +529,11 @@
     "kalshi_title": "Will Fran\u00e7ois Ruffin win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.640296+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.640296+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xc32a544f65e3a8ffec6499e40290f10fa68a3f4a4819dfd366b6cb1fd7c4be1d",
@@ -468,9 +542,11 @@
     "kalshi_title": "Will Bruno Retailleau win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.671339+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.671339+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xf887472a2ac013ef61840034321aa5b46de87ac093ee77ecafca477fdbaadd45",
@@ -490,9 +566,11 @@
     "kalshi_title": "Will Olivier Faure win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.760626+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.760626+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x6ccebbc57547f8b777aa4ef70a452bb5034055d183131a9b6db47fd8d0777921",
@@ -501,9 +579,11 @@
     "kalshi_title": "Will Michel Barnier win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.848649+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.848649+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x3a8209fbd45fef3be23fb3480eb1c961c85f7bdd07d4a3391f5949252156c594",
@@ -512,9 +592,11 @@
     "kalshi_title": "Will Fran\u00e7ois Bayrou win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.877395+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.877395+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xfd431e070263b5f24e43a8fc44532bf41aa008d99cab2330d979913b1c580bd2",
@@ -523,9 +605,11 @@
     "kalshi_title": "Will Ya\u00ebl Braun-Pivet win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.905953+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.905953+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xf39142681d979d4987625065e294cac48bc92ad92356b18f28d57a3fd3f0a316",
@@ -534,9 +618,11 @@
     "kalshi_title": "Will G\u00e9rald Darmanin win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.935545+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.935545+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x4d5a2c980a8d116c14db4307646bdf17067b422a7d8e5ed88ec20213b463efe0",
@@ -545,9 +631,11 @@
     "kalshi_title": "Will Bernard Cazeneuve win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.965317+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.965317+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x06ea9c02b4c6a2f7f07f78e21411bd367636564edb27c72cd038b556aada1a64",
@@ -556,9 +644,11 @@
     "kalshi_title": "Will Mathilde Panot win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:40.994756+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:40.994756+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x12c5b5e4701f172a6045b97eda70f0897aaf6adf566e6f0dc722996ac80b8b81",
@@ -567,9 +657,11 @@
     "kalshi_title": "Will Sarah Knafo win the 2027 French presidential election?",
     "similarity": 1.0,
     "close_days_apart": 397,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:37:41.025224+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:37:41.025224+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 397d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x747dc809fb79e1b05be09c42d6179459a58de2ef3e40f02484a4e1260f741f75",
@@ -600,9 +692,11 @@
     "kalshi_title": "Will Wes Streeting be the next Prime Minister of United Kingdom?",
     "similarity": 1.0,
     "close_days_apart": 1098,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:38:04.319298+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:38:04.319298+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 1098d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xe955eda79ad9ac1e9c055edc23fb5134eb2ace68508645d261c4de8db921f8fa",
@@ -611,9 +705,11 @@
     "kalshi_title": "Will Angela Rayner be the next Prime Minister of United Kingdom?",
     "similarity": 1.0,
     "close_days_apart": 1098,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:38:04.349298+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:38:04.349298+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 1098d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x7ca95f6c38e50e158279df39b2f30dbd005edc94ee64c6e4f50912e40bd16b5c",
@@ -622,9 +718,11 @@
     "kalshi_title": "Will Nigel Farage be the next Prime Minister of United Kingdom?",
     "similarity": 1.0,
     "close_days_apart": 1098,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:38:04.379816+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:38:04.379816+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 1098d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x763a7f1e440693b54c56da02d338c2092053567dd865174387d06ee5612fdc9e",
@@ -633,9 +731,11 @@
     "kalshi_title": "Will Andy Burnham be the next Prime Minister of United Kingdom?",
     "similarity": 1.0,
     "close_days_apart": 1098,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:38:04.409812+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:38:04.409812+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 1098d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xf187c96c1972bff33fb19e543ae44c80f0e158db9d6e6e7d48242b1b83b6d1ae",
@@ -644,9 +744,11 @@
     "kalshi_title": "Will Kemi Badenoch be the next Prime Minister of United Kingdom?",
     "similarity": 1.0,
     "close_days_apart": 1098,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:38:04.445812+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:38:04.445812+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 1098d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xb3fbac28ca420448a4c4b18a1cb6ef4db17d099e5674f5461fe848397d669382",
@@ -655,9 +757,11 @@
     "kalshi_title": "Will Yvette Cooper be the next Prime Minister of United Kingdom?",
     "similarity": 1.0,
     "close_days_apart": 1098,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:38:04.492325+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:38:04.492325+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 1098d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xc11e997578fa83b91b9a0838d90379960628d4834d887c6c5c427576834bc675",
@@ -666,9 +770,11 @@
     "kalshi_title": "Will Shabana Mahmood be the next Prime Minister of United Kingdom?",
     "similarity": 1.0,
     "close_days_apart": 1098,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:38:04.521322+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:38:04.521322+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 1098d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x9e329c0e729c96b40014938bc0cb63c1637995c571c7ba39bab72028e92525da",
@@ -677,9 +783,11 @@
     "kalshi_title": "Will Ed Miliband be the next Prime Minister of United Kingdom?",
     "similarity": 1.0,
     "close_days_apart": 1098,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:38:04.552324+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:38:04.552324+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 1098d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x8025fb16d3cd32c728c42d84999842b6fda4e68a8c838628c4652ad71546bcbf",
@@ -688,9 +796,11 @@
     "kalshi_title": "Will Boris Johnson be the next Prime Minister of United Kingdom?",
     "similarity": 1.0,
     "close_days_apart": 1098,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:38:04.580518+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:38:04.580518+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 1098d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x8e19827705b34f87e142d1112efbdbf8b66e07fcf523aef5deb08af99be057b1",
@@ -699,9 +809,11 @@
     "kalshi_title": "Will Ed Davey be the next Prime Minister of United Kingdom?",
     "similarity": 1.0,
     "close_days_apart": 1098,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:38:04.612515+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:38:04.612515+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 1098d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xbdee97fd2062a991a5c0e223519c56f0a13948fa5da6e23765d01b914db2aab9",
@@ -710,9 +822,11 @@
     "kalshi_title": "Will Bridget Phillipson be the next Prime Minister of United Kingdom?",
     "similarity": 1.0,
     "close_days_apart": 1098,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:38:04.653515+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:38:04.653515+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 1098d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xf365e4c2d0ed67ffb8263cac97570e02664099fd25d1a8bd201e53dc883d86f1",
@@ -721,9 +835,11 @@
     "kalshi_title": "Will Rupert Lowe be the next Prime Minister of United Kingdom?",
     "similarity": 1.0,
     "close_days_apart": 1098,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:38:04.702025+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:38:04.702025+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 1098d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x3c9119a8f3be868a667b922c13f2370bb14cd61944a6b96388df41aa59238213",
@@ -732,9 +848,11 @@
     "kalshi_title": "Will Rachel Reeves be the next Prime Minister of United Kingdom?",
     "similarity": 1.0,
     "close_days_apart": 1098,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:38:04.731026+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:38:04.731026+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 1098d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x6b4b89bb3bfeadcacfd1c256e75dc01e41589c4427387c7114ae6508fbc0e02b",
@@ -754,9 +872,11 @@
     "kalshi_title": "Will David Lammy be the next Prime Minister of United Kingdom?",
     "similarity": 1.0,
     "close_days_apart": 1098,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:38:04.788540+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:38:04.788540+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 1098d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xcead388a140c4356ff21d8571bc84ce0f940b3173e248a3d3aa25814aeb354b1",
@@ -765,9 +885,11 @@
     "kalshi_title": "Will James Cleverly be the next Prime Minister of United Kingdom?",
     "similarity": 1.0,
     "close_days_apart": 1098,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:38:04.816540+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:38:04.816540+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 1098d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xa61700026c9208cdfaf356fce8de01f1108855d45b27b0d79c0516562d23ee77",
@@ -776,9 +898,11 @@
     "kalshi_title": "Will Darren Jones be the next Prime Minister of United Kingdom?",
     "similarity": 1.0,
     "close_days_apart": 1098,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:38:04.845049+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:38:04.845049+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 1098d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xb77f3959b1474d4a086199807c476947461ade64a1b19ce30646c91a78449891",
@@ -787,9 +911,11 @@
     "kalshi_title": "Will Al Carns be the next Prime Minister of United Kingdom?",
     "similarity": 1.0,
     "close_days_apart": 1098,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-02T08:38:04.873564+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-02T08:38:04.873564+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 1098d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xbc88a1fd20ced1ccf45506178e78261c11ecb45ec0a5a35198156228fa4e1e39",
@@ -1174,7 +1300,8 @@
     "close_days_apart": 2,
     "confirmed": true,
     "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:33.520590+00:00"
+    "discovered": "2026-07-07T06:00:33.520590+00:00",
+    "confirmed_by": "auto"
   },
   {
     "pm_condition_id": "0x9af4aa93abfc53d756332ea0ddc4f65377bdd21ee7b979f0a5e5d4b4d3a164c4",
@@ -1249,9 +1376,11 @@
     "kalshi_title": "Will Mugur Is\u0103rescu be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.267175+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.267175+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xcf18ec177d891f1ef83de4d8ac6a4bccd0d1310281c64cc874d70c1885915a0a",
@@ -1260,9 +1389,11 @@
     "kalshi_title": "Will Mircea Geoan\u0103 be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.296450+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.296450+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x9e64a023fd819710361ff4a5f4eb4241644bfd85764437d4b3b1a91bbcd51063",
@@ -1271,9 +1402,11 @@
     "kalshi_title": "Will Anca Dragu be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.327879+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.327879+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xf1dd7ae36e34d287467618748a8c0ba7818393e3d5677dfa67f83d0547d44684",
@@ -1282,9 +1415,11 @@
     "kalshi_title": "Will Lucian Isar be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.362945+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.362945+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x6d2afae5d0ce636cc170d2b7c8ec7a7211e64a0e015a87519c1445810c77b7b5",
@@ -1293,9 +1428,11 @@
     "kalshi_title": "Will C\u0103t\u0103lin Predoiu be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.394347+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.394347+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x12088740bcada66cff2875b94d76b34ce4a3cc12fbe775fd65c48eb60e6fbe70",
@@ -1304,9 +1441,11 @@
     "kalshi_title": "Will Sorin Grindeanu be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.429253+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.429253+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x03c4888efcde763200fa880ba66b0e7b7beded9505989421ed988121f7321b1b",
@@ -1315,9 +1454,11 @@
     "kalshi_title": "Will George Simion be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.462122+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.462122+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x9eec207bf65db44820535ed798801a481944d502c73f4c65e65bb050f2775887",
@@ -1326,9 +1467,11 @@
     "kalshi_title": "Will Marcel Ciolacu be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.523404+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.523404+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x8b405f654944ea74ccb32cb60efeae1a8013769d7782e649269f3af25d54b38d",
@@ -1337,9 +1480,11 @@
     "kalshi_title": "Will Alexandru Rafila be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.556397+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.556397+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xfce8495dd74cfa2b430f7ca5d4f584e86706c3ed7b888c9ddd18227abd88897f",
@@ -1348,9 +1493,11 @@
     "kalshi_title": "Will Sebastian Burduja be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.587387+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.587387+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xca57ce6c46669c59e52518fc5f8ac2ded301a4fe4bb8a09bf5a57129c5847035",
@@ -1359,9 +1506,11 @@
     "kalshi_title": "Will Ionu\u021b Dumitru be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.619641+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.619641+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x3ecb8103c7e47f4c92241c7964fbde09936c343691f6116654bab2fca0fd5077",
@@ -1370,9 +1519,11 @@
     "kalshi_title": "Will Elena Lasconi be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.651199+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.651199+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xa9f3bb38cc06e437a1b10b7e1936eb22fd53d06a1a910f44c27d097a18553f0e",
@@ -1381,9 +1532,11 @@
     "kalshi_title": "Will C\u0103t\u0103lin Drul\u0103 be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.684125+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.684125+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xd4dd41489a42ef4771f1328c215ff5cff5aa5d39e10b31af7b1a9e473c9df822",
@@ -1392,9 +1545,11 @@
     "kalshi_title": "Will Vasile D\u00eencu be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.728615+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.728615+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xd2d99fa77e1dd9cd6c63548e5a200b4f21fad976c6527a730b424322a400b563",
@@ -1403,9 +1558,11 @@
     "kalshi_title": "Will Dacian Ciolo\u0219 be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.763622+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.763622+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xfcafd10171dd94d77f66c2f2d9b071794ba36d2e7c50211e83007bb11ec01b5b",
@@ -1414,9 +1571,11 @@
     "kalshi_title": "Will Emil Boc be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.803376+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.803376+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xfd21a82b0688d2eb74266e0abc071dac267cbb666b4868bf78165ae911e2afdf",
@@ -1425,9 +1584,11 @@
     "kalshi_title": "Will Dominic Fritz be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.839321+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.839321+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x516d3b8bec5ebbe2bbd2a9989930017477e8720958b69636745bce8b2177706c",
@@ -1436,9 +1597,11 @@
     "kalshi_title": "Will Raluca Turcan be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.874414+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.874414+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x716b3dc9ea643518a820b2323f92fecfccf4aee2fef8e77402a3db3849cd07f7",
@@ -1447,9 +1610,11 @@
     "kalshi_title": "Will Lucian Croitoru be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.909593+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.909593+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xf82b579cf848070760c7f5d3c8b3c0fc284159c6f1b98e0dfefe5a6dfdd58aa8",
@@ -1458,9 +1623,11 @@
     "kalshi_title": "Will Delia Velculescu be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.947613+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.947613+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x2c555f7fe391e54f3f2ecd9cf7affc9bd2a0f63edb3c60d96ea78c11764bf6f0",
@@ -1469,9 +1636,11 @@
     "kalshi_title": "Will Nicolae Ciuc\u0103 be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:44.988636+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:44.988636+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x9b1e15b6a442095e549ddddbb2d1c7da16ec17d841741dc237434996a7103a52",
@@ -1480,9 +1649,11 @@
     "kalshi_title": "Will Radu Burnete be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:45.092915+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:45.092915+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0x62c5bc7742aba8792394eb23d24b4de0bcc7c16427977fe9a41dea0caa2396f3",
@@ -1491,9 +1662,11 @@
     "kalshi_title": "Will \u0218erban Matei be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:45.128922+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:45.128922+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xabc341cc5fefcc1611837576594d131336784fa96210008da4e2004123917a84",
@@ -1502,9 +1675,11 @@
     "kalshi_title": "Will Alexandru Nazare be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:45.170908+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:45.170908+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xa6483210e84d0b7709b1476a0cb9d14abb9b40a050c511584718ad563ad5db3e",
@@ -1524,9 +1699,11 @@
     "kalshi_title": "Will Victor Ponta be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:45.347880+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:45.347880+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xdd9f5893277ee642854775472c68410f95eecb0331c1c73c589ad2e1d02aa645",
@@ -1535,9 +1712,11 @@
     "kalshi_title": "Will Eugen Tomac be the next Prime Minister of Romania?",
     "similarity": 1.0,
     "close_days_apart": 6791,
-    "confirmed": true,
-    "auto_confirmed": true,
-    "discovered": "2026-07-07T06:00:45.418921+00:00"
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-07-07T06:00:45.418921+00:00",
+    "confirmed_by": null,
+    "revoked_reason": "close dates 6791d apart (max 3d)"
   },
   {
     "pm_condition_id": "0xd4a3de1964b1f3fa1edeca40dbc3ef6663a56fda84e804066c23096b615904f9",
@@ -2604,7 +2783,8 @@
     "close_days_apart": 2,
     "confirmed": true,
     "auto_confirmed": true,
-    "discovered": "2026-07-12T23:08:33.003230+00:00"
+    "discovered": "2026-07-12T23:08:33.003230+00:00",
+    "confirmed_by": "auto"
   },
   {
     "pm_condition_id": "0x376f0a5ce8279b4bf840018217487848634b686a9669c8c2d79eca67410b1aeb",
@@ -2769,7 +2949,8 @@
     "close_days_apart": 2,
     "confirmed": true,
     "auto_confirmed": true,
-    "discovered": "2026-07-18T20:52:05.569352+00:00"
+    "discovered": "2026-07-18T20:52:05.569352+00:00",
+    "confirmed_by": "auto"
   },
   {
     "pm_condition_id": "0x6dd1738a07a8079b1f18ce9a76c655310e90005ec6b475339625bb1a56dc1d42",
@@ -2781,5 +2962,269 @@
     "confirmed": false,
     "auto_confirmed": false,
     "discovered": "2026-07-18T20:52:25.738819+00:00"
+  },
+  {
+    "pm_condition_id": "0x1a975c8210f5aa11c76d645a4dd746764799310898445689b17fb500a8925c80",
+    "pm_question": "Will Anthony Fauci be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-AFAU",
+    "kalshi_title": "Will Anthony Fauci be arrested before Jan 2027?",
+    "similarity": 0.866,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:32.796648+00:00"
+  },
+  {
+    "pm_condition_id": "0x087d55571a3847d92cab41c9aa6e05d6111dcbf2b95559627d3cf88fc53d22fe",
+    "pm_question": "Will John Brennan be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-JBRE",
+    "kalshi_title": "Will John Brennan be arrested before Jan 2027?",
+    "similarity": 0.864,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:32.819312+00:00"
+  },
+  {
+    "pm_condition_id": "0x6f79a739c0694af2f9047acc2d88311911ff7def34a03b5dcc9e9e816e9e2e29",
+    "pm_question": "Will Mahmoud Khalil be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-MKHA",
+    "kalshi_title": "Will Mahmoud Khalil be arrested before Jan 2027?",
+    "similarity": 0.867,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:32.841525+00:00"
+  },
+  {
+    "pm_condition_id": "0x44cd8b15befa5d0ce8e20dcefc25b91bf44907d6f83d148c7b600336d990085b",
+    "pm_question": "Will James Clapper be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-JCLA",
+    "kalshi_title": "Will James Clapper be arrested before Jan 2027?",
+    "similarity": 0.866,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:32.863531+00:00"
+  },
+  {
+    "pm_condition_id": "0x293a15dc69de092ea5f669af2a0207d7b9dbf32b8e53eae53cdea7785d915747",
+    "pm_question": "Will Jos\u00e9 Luis Rodr\u00edguez Zapatero be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-JZAP",
+    "kalshi_title": "Will Jos\u00e9 Luis Rodr\u00edguez Zapatero be arrested before Jan 2027?",
+    "similarity": 0.914,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:32.889839+00:00"
+  },
+  {
+    "pm_condition_id": "0xa996ddae9ea35ff0c110e5cc04f116714ec5d4013119088f347b27920017e590",
+    "pm_question": "Will Adam Schiff be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-ASCH",
+    "kalshi_title": "Will Adam Schiff be arrested before Jan 2027?",
+    "similarity": 0.863,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:32.910050+00:00"
+  },
+  {
+    "pm_condition_id": "0x1b5f6d557381c9d5e5c8b9cb3aff3396c721fe6fc65c647e9d859adaa15747ce",
+    "pm_question": "Will Letitia James be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-LJAM",
+    "kalshi_title": "Will Letitia James be arrested before Jan 2027?",
+    "similarity": 0.866,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:32.931595+00:00"
+  },
+  {
+    "pm_condition_id": "0x862c6d9cb806315fe626d37e8b9f21585710a98ada2fb9338061574fb9a5f453",
+    "pm_question": "Will Hillary Clinton be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-HCLIN",
+    "kalshi_title": "Will Hillary Clinton be arrested before Jan 2027?",
+    "similarity": 0.868,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:32.953699+00:00"
+  },
+  {
+    "pm_condition_id": "0x19d90e579cbc01149eb72ddc05fe412f7afbe16abc6d599456a7232fde511ffa",
+    "pm_question": "Will Bill Clinton be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-BCLIN",
+    "kalshi_title": "Will Bill Clinton be arrested before Jan 2027?",
+    "similarity": 0.864,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:32.976949+00:00"
+  },
+  {
+    "pm_condition_id": "0x67c568e14e9691872d6f893fe3fc1e5560d792c066357d1d54f644c26ac36457",
+    "pm_question": "Will Loretta Lynch be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-LLYN",
+    "kalshi_title": "Will Loretta Lynch be arrested before Jan 2027?",
+    "similarity": 0.866,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:33.000793+00:00"
+  },
+  {
+    "pm_condition_id": "0x0a08a2869ad15387b7e557ddad43d6973129cae2c0bdbe6740531cc8c2c912cd",
+    "pm_question": "Will Susan Rice be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-SRIC",
+    "kalshi_title": "Will Susan Rice be arrested before Jan 2027?",
+    "similarity": 0.862,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:33.025270+00:00"
+  },
+  {
+    "pm_condition_id": "0x2a09bfbfa26749d75fd57506d752bc4101d4a6aac8ddba9c8f869976885beee0",
+    "pm_question": "Will Candace Owens be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-COWE",
+    "kalshi_title": "Will Candace Owens be arrested before Jan 2027?",
+    "similarity": 0.866,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:33.049809+00:00"
+  },
+  {
+    "pm_condition_id": "0x30f0732734e61902d81cf2d3e37e531de8883b6a2c4cabd8ba3e4035977de1ed",
+    "pm_question": "Will Gavin Newsom be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-GNEW",
+    "kalshi_title": "Will Gavin Newsom be arrested before Jan 2027?",
+    "similarity": 0.864,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:33.072352+00:00"
+  },
+  {
+    "pm_condition_id": "0x47027f725e288491ebd5c0fff82b13cd590c643ba955caaf8802f4a5b492562a",
+    "pm_question": "Will Benjamin Netanyahu be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-BNET",
+    "kalshi_title": "Will Benjamin Netanyahu be arrested before Jan 2027?",
+    "similarity": 0.871,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:33.095892+00:00"
+  },
+  {
+    "pm_condition_id": "0x3585de6c677867fb0e3b405c92da51b09a968781a0b66a8de6c98e46c789535e",
+    "pm_question": "Will John Kerry be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-JKER",
+    "kalshi_title": "Will John Kerry be arrested before Jan 2027?",
+    "similarity": 0.862,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:33.117921+00:00"
+  },
+  {
+    "pm_condition_id": "0xf0f06f10ca905fa971609b18ea337047068e80e8fed592886edf1716a71fe389",
+    "pm_question": "Will Barack Obama be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-BOM",
+    "kalshi_title": "Will Barack Obama be arrested before Jan 2027?",
+    "similarity": 0.864,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:33.141458+00:00"
+  },
+  {
+    "pm_condition_id": "0xcecf072e20347bb9bc5325b0bf23111add4d3700513d847bb6169d795a037ad0",
+    "pm_question": "Will Pam Bondi be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-PBON",
+    "kalshi_title": "Will Pam Bondi be arrested before Jan 2027?",
+    "similarity": 0.86,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:33.163994+00:00"
+  },
+  {
+    "pm_condition_id": "0xbe555c50fc49ae7f1a970fbe13f226d179c192d87daa71c7ca082464b71fb8f6",
+    "pm_question": "Will Tom Homan be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-THOM",
+    "kalshi_title": "Will Tom Homan be arrested before Jan 2027?",
+    "similarity": 0.86,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:33.186027+00:00"
+  },
+  {
+    "pm_condition_id": "0x61cb5d4218aae1f7203575a84a78d3055dd2d530bc0de203b7776e4696870af1",
+    "pm_question": "Will Kash Patel be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-KPAT",
+    "kalshi_title": "Will Kash Patel be arrested before Jan 2027?",
+    "similarity": 0.862,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:33.209565+00:00"
+  },
+  {
+    "pm_condition_id": "0x950ae84dd0900bc6995ff8463c5ce8a373b7b2d8b5831b0f70896c324a97bd07",
+    "pm_question": "Will Brandon Johnson be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-BJOH",
+    "kalshi_title": "Will Brandon Johnson be arrested before Jan 2027?",
+    "similarity": 0.868,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:33.234118+00:00"
+  },
+  {
+    "pm_condition_id": "0x9bab81d09284255c1e27fe291c05f096e666a998af69c06c1368addb5eb760b4",
+    "pm_question": "Will Lisa Cook be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-LCOO",
+    "kalshi_title": "Will Lisa Cook be arrested before Jan 2027?",
+    "similarity": 0.86,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:33.259111+00:00"
+  },
+  {
+    "pm_condition_id": "0x0078d4162ef6aa7afe41df7cd973d031d34113029c8adea2321d7da0b7801bcb",
+    "pm_question": "Will Lee Jun-seok be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-LJUN",
+    "kalshi_title": "Will Lee Jun-seok be arrested before Jan 2027?",
+    "similarity": 0.881,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:33.286156+00:00"
+  },
+  {
+    "pm_condition_id": "0x80689a62869f77d8bc45b306e781a026cf40280863da66e205799ed01f142868",
+    "pm_question": "Will Joe Biden be arrested before 2027?",
+    "kalshi_ticker": "KXARREST-27JAN-JBID",
+    "kalshi_title": "Will Joe Biden be arrested before Jan 2027?",
+    "similarity": 0.86,
+    "close_days_apart": null,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:33.308186+00:00"
+  },
+  {
+    "pm_condition_id": "0x95783b62c693ea42d8613482a625828fc14a288e8e8440b974c54d42f4ffd04b",
+    "pm_question": "Israel and Saudi Arabia normalize relations before 2027?",
+    "kalshi_ticker": "KXABRAHAMQ-27-JAN01",
+    "kalshi_title": "Will Israel and Qatar normalize relations before 2027?",
+    "similarity": 0.751,
+    "close_days_apart": 2,
+    "confirmed": false,
+    "auto_confirmed": false,
+    "discovered": "2026-08-01T04:41:56.758702+00:00"
   }
 ]
